@@ -18,6 +18,7 @@ My solutions to LeetCode problems using Python and Java
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0169-majority-element) |
@@ -26,6 +27,7 @@ My solutions to LeetCode problems using Python and Java
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 ## Sorting
