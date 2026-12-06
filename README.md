@@ -33,6 +33,7 @@ My solutions to LeetCode problems using Python and Java
 | [0001-two-sum](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0383-ransom-note) |
@@ -73,6 +74,7 @@ My solutions to LeetCode problems using Python and Java
 | [0013-roman-to-integer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
+| [0205-isomorphic-strings](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0392-is-subsequence) |
