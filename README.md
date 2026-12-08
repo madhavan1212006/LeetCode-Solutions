@@ -30,6 +30,7 @@ My solutions to LeetCode problems using Python and Java
 | [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0228-summary-ranges) |
+| [0238-product-of-array-except-self](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 ## Hash Table
 |  |
@@ -96,4 +97,8 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
