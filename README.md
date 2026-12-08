@@ -12,6 +12,7 @@ My solutions to LeetCode problems using Python and Java
 | ------- |
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 ## Recursion
 |  |
 | ------- |
@@ -25,6 +26,7 @@ My solutions to LeetCode problems using Python and Java
 | [0088-merge-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0228-summary-ranges) |
 ## Hash Table
@@ -62,6 +64,7 @@ My solutions to LeetCode problems using Python and Java
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0392-is-subsequence](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
