@@ -13,6 +13,7 @@ My solutions to LeetCode problems using Python and Java
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 ## Recursion
 |  |
 | ------- |
@@ -29,6 +30,7 @@ My solutions to LeetCode problems using Python and Java
 | [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0228-summary-ranges) |
+| [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +40,7 @@ My solutions to LeetCode problems using Python and Java
 | [0205-isomorphic-strings](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0383-ransom-note) |
 ## Sorting
 |  |
@@ -85,4 +88,12 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
