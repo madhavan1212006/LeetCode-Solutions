@@ -24,6 +24,7 @@ My solutions to LeetCode problems using Python and Java
 | [0001-two-sum](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0045-jump-game-ii](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -74,6 +75,7 @@ My solutions to LeetCode problems using Python and Java
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0392-is-subsequence) |
@@ -106,5 +108,6 @@ My solutions to LeetCode problems using Python and Java
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
