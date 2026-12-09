@@ -24,6 +24,7 @@ My solutions to LeetCode problems using Python and Java
 | [0001-two-sum](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0045-jump-game-ii](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
@@ -114,4 +115,8 @@ My solutions to LeetCode problems using Python and Java
 | ------- |
 | [0045-jump-game-ii](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0055-jump-game) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
