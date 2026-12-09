@@ -8,6 +8,7 @@ My solutions to LeetCode problems using Python and Java
 | ------- |
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0876-middle-of-the-linked-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -81,6 +82,7 @@ My solutions to LeetCode problems using Python and Java
 | [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0876-middle-of-the-linked-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
