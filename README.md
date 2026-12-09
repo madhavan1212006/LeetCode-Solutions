@@ -35,6 +35,7 @@ My solutions to LeetCode problems using Python and Java
 | [0228-summary-ranges](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0704-binary-search](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -119,4 +120,5 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
