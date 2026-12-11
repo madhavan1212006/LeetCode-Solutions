@@ -16,6 +16,7 @@ My solutions to LeetCode problems using Python and Java
 | [0013-roman-to-integer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0412-fizz-buzz](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Recursion
 |  |
 | ------- |
@@ -102,6 +103,7 @@ My solutions to LeetCode problems using Python and Java
 | [0344-reverse-string](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Trie
 |  |
 | ------- |
@@ -133,4 +135,8 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
