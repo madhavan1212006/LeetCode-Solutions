@@ -9,6 +9,7 @@ My solutions to LeetCode problems using Python and Java
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0138-copy-list-with-random-pointer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0876-middle-of-the-linked-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Math
@@ -24,6 +25,7 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0143-reorder-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Array
 |  |
 | ------- |
@@ -86,6 +88,7 @@ My solutions to LeetCode problems using Python and Java
 | [0088-merge-sorted-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0344-reverse-string) |
@@ -151,4 +154,8 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0146-lru-cache) |
+## Stack
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
