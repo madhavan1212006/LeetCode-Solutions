@@ -8,6 +8,7 @@ My solutions to LeetCode problems using Python and Java
 | ------- |
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0876-middle-of-the-linked-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
@@ -48,6 +49,7 @@ My solutions to LeetCode problems using Python and Java
 | [0001-two-sum](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
@@ -114,6 +116,7 @@ My solutions to LeetCode problems using Python and Java
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0380-insert-delete-getrandom-o1](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 ## Randomized
 |  |
@@ -142,4 +145,8 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
