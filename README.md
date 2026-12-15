@@ -7,6 +7,7 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0025-reverse-nodes-in-k-group](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0138-copy-list-with-random-pointer](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0143-reorder-list) |
@@ -25,6 +26,7 @@ My solutions to LeetCode problems using Python and Java
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0025-reverse-nodes-in-k-group](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0143-reorder-list](https://github.com/madhavan1212006/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Array
 |  |
